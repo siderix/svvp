@@ -1,0 +1,13 @@
+[package]
+name = "svvp_compiler"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+publish = false
+
+[[bin]]
+name = "svvp-cc"
+path = "src/main.rs"
+
+[dependencies]
+svvp_isa = { path = "../isa" }

@@ -1,0 +1,15 @@
+/target/
+/build/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.bit
+*.hwh
+*.xsa
+*.dcp
+*.jou
+*.log
+*.str
+.Xil/
+vivado_project/
